@@ -1,0 +1,10 @@
+# Dependencies and build output (used once we move to React with Vite)
+node_modules/
+dist/
+
+# Environment files: never commit secrets
+.env
+
+# System files
+.DS_Store
+Thumbs.db

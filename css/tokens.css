@@ -1,0 +1,23 @@
+/* Design tokens: every colour and font on the site comes from here.
+   Change a value once and it updates everywhere it is used. */
+
+:root {
+  /* Colours: backgrounds */
+  --color-page: #f7f7f4; /* warm white: page background */
+  --color-surface: #ffffff; /* cards, sidebar, form fields */
+  --color-band: #e7ebee; /* image placeholders, section bands */
+  --color-border: #c9d0d6; /* dividers and outlines */
+
+  /* Colours: text */
+  --color-ink: #202a33; /* headings and body text */
+  --color-muted: #56616b; /* descriptions, captions, dates */
+
+  /* Colours: accent and details */
+  --color-accent: #183b56; /* navy: buttons, links, footer */
+  --color-bronze: #b18a5b; /* decoration only, never text */
+  --color-bronze-text: #7e5f39; /* small labels on light backgrounds */
+  --color-bronze-on-navy: #d4b68e; /* small labels on navy */
+
+  /* Type */
+  --font-main: "Archivo", system-ui, sans-serif;
+}
